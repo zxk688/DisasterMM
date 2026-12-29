@@ -4,6 +4,8 @@
 
 **An Event-Centric Multiview Multimodal Benchmark for Comprehensive Disaster Understanding**
 
+![Framework](overview.png)
+
 [![IEEE GRSM](https://img.shields.io/badge/IEEE_GRSM-2026-00629B?style=flat-square)](https://ieeexplore.ieee.org/document/11866995)
 [![DOI](https://img.shields.io/badge/DOI-10.1109%2FMGRS.2026.3759707-23455B?style=flat-square)](https://doi.org/10.1109/MGRS.2026.3759707)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-CAPTAIN--RS-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/CAPTAIN-RS)
