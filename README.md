@@ -17,20 +17,8 @@ Hangyu Ye<sup>1</sup> · Yaopeng Han<sup>1</sup> · Jie Zheng<sup>2</sup> · Cha
 
 </div>
 
-**Can a model tell what happened during a disaster without inventing what it cannot see?** DisasterMM tests this question across **51 real events** and **8 disaster types**. Each event brings together overhead imagery, before-and-after image pairs, and on-site photographs. Models answer questions about these observations, then use the answers to write a single disaster assessment.
 
-## Same images, different answers
-
-In one Midwest flood example, neither image shows obvious inundation. We kept the image pair and answer choices fixed and changed only the wording of the question.
-
-| Prompt framing | Question | Models that correctly reported no visible flooding |
-| --- | --- | ---: |
-| Assumes flooding | How did the area covered by floodwater change? | **2 / 10** |
-| Neutral | Which statement best describes the two images? | **8 / 10** |
-
-Six models changed their answer. This example from Figure 6 illustrates **anchoring bias**. An event label can be correct for the region even when the images of a particular location show no visible flooding.
-
-## Dataset
+## 📂Dataset
 
 | Observation | Images | What the view reveals |
 | --- | ---: | --- |
@@ -61,7 +49,7 @@ The remote sensing imagery draws on GVLM, GF-FloodNet, BlessemFlood21, xBD, and 
 
 </details>
 
-## From observations to a report
+## 📜From observations to a report
 
 Consider the tornado event in Figure 3. Each view answers a different part of the same question about damage.
 
@@ -73,7 +61,7 @@ Consider the tornado event in Figure 3. Each view answers a different part of th
 
 A cross-view question asks how the local damage fits the regional pattern. A grounded report can describe the corridor and the types of damage visible within it. The photographs alone cannot establish how many people were affected.
 
-## Evaluation
+## 🚀Evaluation
 
 We evaluate **10 multimodal large language models from 7 families** in a zero-shot setting. The fixed test set contains **15 events**, each with equal weight in the event-level results.
 
@@ -99,7 +87,7 @@ The paper uses each checkpoint’s native image processor, batch size 1, seed 42
 
 </details>
 
-## Results
+## 🛠️Results
 
 **Qwen3-VL-8B** leads the six-dimensional evaluation at **71.73%**. **InternVL3-14B** leads event-level VQA, while **Qwen3-VL-4B** leads captioning. The table reports event averages from Table 3, sorted by the six-dimensional score. Higher is better in every column.
 
@@ -139,12 +127,12 @@ The paper uses each checkpoint’s native image processor, batch size 1, seed 42
 
 </details>
 
-### What the report reveals
+### 🔍 What the report reveals
 
 - **Connecting views is easier than limiting claims.** Across the 10 models, cross-view integration averaged **3.60/5**, while respecting the limits of the evidence averaged **2.74/5**. All 10 models showed this gap (Figure 7).
 - **Correct answers can become incorrect reports.** In the Sunda Strait tsunami case, InternVL3-8B correctly identified a narrow inlet linking a bay to the sea. Its report then described the bay as entirely enclosed. The corresponding evidence atom scored **1/5** (Table 7 and accompanying analysis).
 
-## Citation
+## 🏷️Citation
 
 If you use DisasterMM in your research, please cite our [IEEE Geoscience and Remote Sensing Magazine paper](https://doi.org/10.1109/MGRS.2026.3759707).
 
@@ -162,4 +150,4 @@ If you use DisasterMM in your research, please cite our [IEEE Geoscience and Rem
 }
 ```
 
-**Corresponding author** · [Chao Pang](mailto:pangchao@whu.edu.cn)
+
